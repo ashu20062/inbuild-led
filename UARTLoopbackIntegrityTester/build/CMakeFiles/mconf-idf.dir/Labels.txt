@@ -1,0 +1,13 @@
+# Target labels
+ mconf-idf
+# Source files and their labels
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/CMakeFiles/mconf-idf
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/CMakeFiles/mconf-idf.rule
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/CMakeFiles/mconf-idf-complete.rule
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/mconf-idf-prefix/src/mconf-idf-stamp/mconf-idf-build.rule
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/mconf-idf-prefix/src/mconf-idf-stamp/mconf-idf-configure.rule
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/mconf-idf-prefix/src/mconf-idf-stamp/mconf-idf-download.rule
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/mconf-idf-prefix/src/mconf-idf-stamp/mconf-idf-install.rule
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/mconf-idf-prefix/src/mconf-idf-stamp/mconf-idf-mkdir.rule
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/mconf-idf-prefix/src/mconf-idf-stamp/mconf-idf-patch.rule
+/mnt/h/gg/UARTLoopbackIntegrityTester/build/mconf-idf-prefix/src/mconf-idf-stamp/mconf-idf-update.rule
